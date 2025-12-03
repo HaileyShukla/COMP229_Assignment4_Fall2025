@@ -1,0 +1,32 @@
+<%- include('partials/head') %>
+<%- include('partials/nav') %>
+
+<div class="container py-5">
+  <h1 class="display-6 fw-bold mb-4">About</h1>
+
+  <div class="row g-4 align-items-start">
+    <div class="col-md-4 text-center">
+      <img src="/images/me.jpg?v=2" alt="Hailey Shukla headshot" class="avatar rounded-3" width="220" height="220">
+      <div class="mt-3">
+        <a class="btn btn-outline-primary" href="/resume.pdf" target="_blank" rel="noopener">View Resume (PDF)</a>
+      </div>
+    </div>
+    <div class="col-md-8">
+      <div class="section-card">
+        <h3 class="mb-2">Hi, I’m Hailey 👋</h3>
+        <p>
+          I build responsive, accessible web interfaces and server-rendered sites with Express & EJS.
+          Comfortable with Bootstrap, custom CSS, simple REST endpoints, and deploying to Render/Netlify.
+        </p>
+        <ul class="highlights">
+          <li>Pages: Home, About, Projects, Services, Contact</li>
+          <li>Routing & partials with EJS</li>
+          <li>Contact form POST + redirect</li>
+          <li>Deployments: Netlify (static), Render (server)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>

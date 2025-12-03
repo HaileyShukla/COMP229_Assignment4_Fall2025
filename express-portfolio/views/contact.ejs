@@ -1,0 +1,42 @@
+<%- include('partials/head') %>
+<%- include('partials/nav') %>
+
+<div class="container py-5">
+  <h1 class="display-6 fw-bold mb-4">Contact</h1>
+
+  <div class="row g-4">
+    <!-- Left info panel -->
+    <div class="col-md-5">
+      <div class="section-card contact-panel">
+        <h5 class="mb-3">Get in touch</h5>
+        <p class="mb-2"><strong>Email:</strong> hshukl14@my.centennialcollege.com</p>
+        <p class="mb-2"><strong>Phone:</strong> (555) 123-4567</p>
+        <p class="mb-0">Toronto, ON</p>
+      </div>
+    </div>
+
+    <!-- Right form -->
+    <div class="col-md-7">
+      <div class="section-card">
+        <h5 class="mb-3">Send a message</h5>
+        <form action="/contact" method="POST" class="form">
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input id="name" name="name" class="form-control" required/>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" type="email" class="form-control" required/>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+          </div>
+          <button class="btn btn-brand" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>
